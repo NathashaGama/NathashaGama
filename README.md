@@ -1,4 +1,4 @@
 Oi oi, bem vindos ao meu perfil🌱. 
 
-/desenvolvedora Banco de Dados/
+<desenvolvedora Banco de Dados>
 
